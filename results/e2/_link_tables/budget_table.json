@@ -1,0 +1,182 @@
+[
+{
+"snr": 0.0,
+"n_sym": 96,
+"bound_bits": 72,
+"bound_res_q25": null,
+"fec_rate": "1/4",
+"fec_bits": 21,
+"fec_fer": 0.05,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 192,
+"bound_bits": 145,
+"bound_res_q25": null,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 384,
+"bound_bits": 291,
+"bound_res_q25": 8,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 768,
+"bound_bits": 583,
+"bound_res_q25": 16,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 1536,
+"bound_bits": 1167,
+"bound_res_q25": 24,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 3072,
+"bound_bits": 2335,
+"bound_res_q25": 32,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 6144,
+"bound_bits": 4671,
+"bound_res_q25": 48,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 12288,
+"bound_bits": 9343,
+"bound_res_q25": 64,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 0.0,
+"n_sym": 24576,
+"bound_bits": 18686,
+"bound_res_q25": 112,
+"fec_rate": null,
+"fec_bits": 0,
+"fec_fer": null,
+"fec_res_q25": null
+},
+{
+"snr": 10.0,
+"n_sym": 96,
+"bound_bits": 155,
+"bound_res_q25": 8,
+"fec_rate": "3/4",
+"fec_bits": 108,
+"fec_fer": 0.02,
+"fec_res_q25": null
+},
+{
+"snr": 10.0,
+"n_sym": 192,
+"bound_bits": 311,
+"bound_res_q25": 8,
+"fec_rate": "3/4",
+"fec_bits": 252,
+"fec_fer": 0.0275,
+"fec_res_q25": 8
+},
+{
+"snr": 10.0,
+"n_sym": 384,
+"bound_bits": 623,
+"bound_res_q25": 16,
+"fec_rate": "3/4",
+"fec_bits": 540,
+"fec_fer": 0.0496,
+"fec_res_q25": 16
+},
+{
+"snr": 10.0,
+"n_sym": 768,
+"bound_bits": 1247,
+"bound_res_q25": 24,
+"fec_rate": "2/3",
+"fec_bits": 990,
+"fec_fer": 0.0125,
+"fec_res_q25": 24
+},
+{
+"snr": 10.0,
+"n_sym": 1536,
+"bound_bits": 2495,
+"bound_res_q25": 32,
+"fec_rate": "2/3",
+"fec_bits": 2014,
+"fec_fer": 0.025,
+"fec_res_q25": 32
+},
+{
+"snr": 10.0,
+"n_sym": 3072,
+"bound_bits": 4990,
+"bound_res_q25": 48,
+"fec_rate": "2/3",
+"fec_bits": 4062,
+"fec_fer": 0.0423,
+"fec_res_q25": 48
+},
+{
+"snr": 10.0,
+"n_sym": 6144,
+"bound_bits": 9981,
+"bound_res_q25": 64,
+"fec_rate": "2/3",
+"fec_bits": 8158,
+"fec_fer": 0.0499,
+"fec_res_q25": 64
+},
+{
+"snr": 10.0,
+"n_sym": 12288,
+"bound_bits": 19963,
+"bound_res_q25": 112,
+"fec_rate": "1/2",
+"fec_bits": 12257,
+"fec_fer": 0.0,
+"fec_res_q25": 96
+},
+{
+"snr": 10.0,
+"n_sym": 24576,
+"bound_bits": 39926,
+"bound_res_q25": 160,
+"fec_rate": "1/2",
+"fec_bits": 24545,
+"fec_fer": 0.0063,
+"fec_res_q25": 112
+}
+]

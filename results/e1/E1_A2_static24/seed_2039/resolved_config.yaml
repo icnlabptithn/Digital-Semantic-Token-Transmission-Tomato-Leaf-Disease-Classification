@@ -1,0 +1,71 @@
+runtime:
+  seed: 2039
+  device: auto
+  run_dir: runs/e1/E1_A2_static24/seed_2039
+  epochs: 80
+  selection_metric: macro_f1
+data:
+  root_dir: .
+  train_csv: data/tomato/train.csv
+  val_csv: data/tomato/val.csv
+  test_csv: data/tomato/test.csv
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  augment_train: true
+  strict: true
+model:
+  type: digital_semcom
+  backbone: mobilenet_v3_small
+  pretrained: true
+  token_dim: 128
+  channel_dim: 32
+  grid_size: 7
+  csi_dim: 4
+  decoder_hidden_dim: 256
+  dropout: 0.1
+  gate:
+    enabled: true
+    use_csi: false
+    top_k: 24
+    hidden_dim: 128
+    soft_train: true
+    select_mode: static
+    trainable: false
+    csi_repr: full
+  vq:
+    num_codes: 256
+    commitment_loss_weight: 0.25
+digital:
+  modulation: qpsk
+  repetition: 1
+  train_receiver: soft
+channel:
+  type: tr38901_rel19_tdl
+  profile: TDL-C
+  carrier_frequency_ghz: 3.5
+  delay_spread_ns: 100.0
+  sample_period_ns: 25.0
+  doppler_hz: 0.0
+  csi_dim: 4
+  normalize_power: true
+  equalize: true
+loss:
+  budget_bits: 192
+  lambda_rate: 0.1
+  lambda_sparse: 0.0
+  lambda_commit: 0.25
+optimizer:
+  name: adamw
+  lr: 0.0001
+  weight_decay: 0.0001
+  grad_clip_norm: 5.0
+eval:
+  snr_points:
+  - -5
+  - 0
+  - 5
+  - 10
+  - 15
+  - 20
+  log_code_histogram: true

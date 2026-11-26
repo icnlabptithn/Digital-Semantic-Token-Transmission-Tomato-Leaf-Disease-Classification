@@ -1,0 +1,416 @@
+{
+  "scan:96:-5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:96:0": {
+    "resolution": 16,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:96:5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:96:10": {
+    "resolution": 8,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:96:15": {
+    "resolution": 16,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:96:20": {
+    "resolution": 16,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:192:-5": {
+    "resolution": 8,
+    "quality": 10,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:192:0": {
+    "resolution": 8,
+    "quality": 25,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:192:5": {
+    "resolution": 8,
+    "quality": 50,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:192:10": {
+    "resolution": 16,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:192:15": {
+    "resolution": 16,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:192:20": {
+    "resolution": 16,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:384:-5": {
+    "resolution": 16,
+    "quality": 1,
+    "repetition": 4,
+    "feasible": true
+  },
+  "scan:384:0": {
+    "resolution": 8,
+    "quality": 25,
+    "repetition": 4,
+    "feasible": true
+  },
+  "scan:384:5": {
+    "resolution": 8,
+    "quality": 50,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:384:10": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:384:15": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:384:20": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:768:-5": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:768:0": {
+    "resolution": 32,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:768:5": {
+    "resolution": 64,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:768:10": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:768:15": {
+    "resolution": 32,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:768:20": {
+    "resolution": 32,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:1536:-5": {
+    "resolution": 32,
+    "quality": 1,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:1536:0": {
+    "resolution": 64,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:1536:5": {
+    "resolution": 64,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "scan:1536:10": {
+    "resolution": 16,
+    "quality": 50,
+    "repetition": 4,
+    "feasible": true
+  },
+  "scan:1536:15": {
+    "resolution": 32,
+    "quality": 50,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:1536:20": {
+    "resolution": 64,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:3072:-5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:3072:0": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:3072:5": {
+    "resolution": 16,
+    "quality": 50,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:3072:10": {
+    "resolution": 16,
+    "quality": 50,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:3072:15": {
+    "resolution": 64,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:3072:20": {
+    "resolution": 64,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:6144:-5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:6144:0": {
+    "resolution": 16,
+    "quality": 10,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:6144:5": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:6144:10": {
+    "resolution": 32,
+    "quality": 25,
+    "repetition": 8,
+    "feasible": true
+  },
+  "scan:6144:15": {
+    "resolution": 64,
+    "quality": 75,
+    "repetition": 1,
+    "feasible": true
+  },
+  "scan:6144:20": {
+    "resolution": 64,
+    "quality": 50,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:96:-5": {
+    "feasible": false
+  },
+  "full:96:0": {
+    "feasible": false
+  },
+  "full:96:5": {
+    "feasible": false
+  },
+  "full:96:10": {
+    "feasible": false
+  },
+  "full:96:15": {
+    "feasible": false
+  },
+  "full:96:20": {
+    "feasible": false
+  },
+  "full:192:-5": {
+    "feasible": false
+  },
+  "full:192:0": {
+    "feasible": false
+  },
+  "full:192:5": {
+    "feasible": false
+  },
+  "full:192:10": {
+    "feasible": false
+  },
+  "full:192:15": {
+    "feasible": false
+  },
+  "full:192:20": {
+    "feasible": false
+  },
+  "full:384:-5": {
+    "feasible": false
+  },
+  "full:384:0": {
+    "feasible": false
+  },
+  "full:384:5": {
+    "feasible": false
+  },
+  "full:384:10": {
+    "feasible": false
+  },
+  "full:384:15": {
+    "feasible": false
+  },
+  "full:384:20": {
+    "feasible": false
+  },
+  "full:768:-5": {
+    "feasible": false
+  },
+  "full:768:0": {
+    "feasible": false
+  },
+  "full:768:5": {
+    "feasible": false
+  },
+  "full:768:10": {
+    "feasible": false
+  },
+  "full:768:15": {
+    "feasible": false
+  },
+  "full:768:20": {
+    "feasible": false
+  },
+  "full:1536:-5": {
+    "feasible": false
+  },
+  "full:1536:0": {
+    "feasible": false
+  },
+  "full:1536:5": {
+    "feasible": false
+  },
+  "full:1536:10": {
+    "feasible": false
+  },
+  "full:1536:15": {
+    "feasible": false
+  },
+  "full:1536:20": {
+    "feasible": false
+  },
+  "full:3072:-5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:3072:0": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:3072:5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:3072:10": {
+    "resolution": 8,
+    "quality": 10,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:3072:15": {
+    "resolution": 16,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:3072:20": {
+    "resolution": 16,
+    "quality": 75,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:6144:-5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "full:6144:0": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "full:6144:5": {
+    "resolution": 8,
+    "quality": 1,
+    "repetition": 2,
+    "feasible": true
+  },
+  "full:6144:10": {
+    "resolution": 8,
+    "quality": 50,
+    "repetition": 2,
+    "feasible": true
+  },
+  "full:6144:15": {
+    "resolution": 32,
+    "quality": 50,
+    "repetition": 1,
+    "feasible": true
+  },
+  "full:6144:20": {
+    "resolution": 64,
+    "quality": 25,
+    "repetition": 1,
+    "feasible": true
+  }
+}

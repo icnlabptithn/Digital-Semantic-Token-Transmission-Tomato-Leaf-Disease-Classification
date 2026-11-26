@@ -1,0 +1,13 @@
+{
+  "accuracy": 0.7910798122065728,
+  "macro_f1": 0.7531156344346976,
+  "loss_cls": 0.9227935458932605,
+  "loss_rate": 0.0,
+  "rate_mean": 0.0,
+  "rate_soft_mean": 0.0,
+  "loss_sparse": 0.0,
+  "tokens_kept_mean": 0.0,
+  "loss_vq": 0.0,
+  "loss_rob": 0.0,
+  "loss_total": 0.9227935458932605
+}

@@ -1,0 +1,427 @@
+image_path,label,source,split
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_1082.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_8061.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3726.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_8049.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6956.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7498.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_5725.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7386.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1572.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8354.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_5188.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_353.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7806.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4475.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7334.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6465.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6088.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_376.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6969.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5337.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2682.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_1439.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_5187.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_347.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_4708.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7191.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_45.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4642.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1075.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6448.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4276.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7279.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_819.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_6540.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_408.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6252.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/test_69.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3135.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_172(1).jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_558.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_762.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1320.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/test_331.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1307.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/test_100.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7159.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1311.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2969.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7183.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2453.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2778.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_316(1).jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4418.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4332.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_1037.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/test_226.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3095.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_6451.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2107.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5952.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2880.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_771.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_321.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7000.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4718.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_48.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_3854.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_992.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6419.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7702.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_1787.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2810.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_788.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6310.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4471.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_95.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7797.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2814.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_5805.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7690.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_1210.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4876.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4814.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1606.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_6167.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6659.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/test_439.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_294.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3285.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_7476.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/test_157.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2243.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_3856.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_989.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2755.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2876.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/test_290.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_75.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3118.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5048.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_5906.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4604.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3403.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7092.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_94.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/test_270.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2282.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1756.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6497.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_5684.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7814.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3398.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8344.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4809.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_974.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_4182.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4176.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3650.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_806.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_513.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_379.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6578.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_8236.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_6324.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4524.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4473.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5829.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5352.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2564.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4735.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7597.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/test_134.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7194.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7106.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_7474.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1074.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2274.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7751.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_422.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7213.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7971.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5351.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2891.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7085.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_309.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_3233.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_5594.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8337.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_93.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5624.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2506.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_4171.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4162.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7686.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_975.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7001.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5457.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_817.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_3242.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2315.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_172.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4861.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4519.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_5590.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7578.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6570.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7271.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1008.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_4793.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5945.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_8226.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_5756.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2864.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_4130.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7796.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2987.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8296.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5646.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1888.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/test_37.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_344.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3395.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/test_278.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1897.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_207.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7752.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7086.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5779.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7273.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3755.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_503.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/test_345.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/test_195.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7580.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_796.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_7156.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_6166.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1615.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_78.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4476.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3096.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5331.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/test_285.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4183.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5385.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7309.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7499.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_1875.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5359.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2665.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_1720.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2812.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7178.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4997.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5339.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3555.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5830.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7681.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1900.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7102.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7218.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_4574.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_408.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_5303.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_6056.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_306.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_92.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7641.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1619.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5435.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_5570.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_6914.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2887.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_8123.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8166.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_5807.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_64.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_6534.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7811.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_82.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2301.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_90.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3828.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5332.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_560.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_2362.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_1901.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_8148.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5566.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_81.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_801.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_800.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6444.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1898.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6442.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3144.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6033.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_2273.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7356.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_8232.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4086.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7184.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2632.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/test_315(1).jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_837.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_417.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4868.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6487.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_971.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5658.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7503.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_1434.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_773.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7278.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7962.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_376.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4872.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6053.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_808.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2809.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_223.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7674.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_380.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7387.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7935.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7631.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5560.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3832.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2884.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5441.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7802.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_3819.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3794.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7347.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4477.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7469.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_74.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_8092.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_8017.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6354.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_1484.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4638.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_970.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_2591.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_3013.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1755.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/test_263.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5004.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2879.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1581.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_8090.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3049.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6035.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_454.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1617.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4531.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_8091.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4639.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_8016.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7070.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_1420.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7692.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2777.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6483.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_1339.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6496.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5341.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3050.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4318.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_1468.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5349.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_5681.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_8073.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_4596.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_1812.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_76.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4525.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_6001.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/test_3.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3654.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_5733.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_858.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_4641.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2818.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_8047.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_5545.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3820.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/test_326.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_3818.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_4172.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6388.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7286.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_7345.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6959.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5660.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_4393.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_1076.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3695.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5356.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7775.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4159.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2277.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4839.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_7808.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_2512.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_6473.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_7973.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_968.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_6511.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_5293.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_660.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4158.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_498.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_7784.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_3852.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_5481.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7934.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6809.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7379.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6377.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2779.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_7767.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_3725.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_5558.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2330.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_316.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_8139.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_327.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_1262.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_3853.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_6650.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_1243.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_4529.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_2575.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_106.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6574.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2458.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_385.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_3186.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_8219.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_6533.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_8121.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_6783.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_6139.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_6566.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_2850.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_6626.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_1290.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf mosaic virus/train_8126.jpg,Tomato leaf mosaic virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1601.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_1575.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_3694.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_2875.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_5599.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_7288.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf late blight/train_6323.jpg,Tomato leaf late blight,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_8434.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_2510.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_2140.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf bacterial spot/train_4424.jpg,Tomato leaf bacterial spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_794.jpg,Tomato leaf yellow virus,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Early blight leaf/train_7710.jpg,Tomato Early blight leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf/train_4472.jpg,Tomato leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato Septoria leaf spot/train_7722.jpg,Tomato Septoria leaf spot,plantdoc,test
+data/tomato-plantdoc-mod/Tomato mold leaf/train_6164.jpg,Tomato mold leaf,plantdoc,test
+data/tomato-plantdoc-mod/Tomato leaf yellow virus/train_2309.jpg,Tomato leaf yellow virus,plantdoc,test

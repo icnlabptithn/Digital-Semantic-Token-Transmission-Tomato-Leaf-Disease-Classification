@@ -1,0 +1,58 @@
+runtime:
+  seed: 2040
+  device: auto
+  run_dir: runs/e2/E2_classifier_degaug/seed_2040
+  epochs: 80
+  selection_metric: macro_f1
+data:
+  root_dir: .
+  train_csv: data/tomato/train.csv
+  val_csv: data/tomato/val.csv
+  test_csv: data/tomato/test.csv
+  image_size: 224
+  batch_size: 32
+  num_workers: 4
+  augment_train: true
+  strict: true
+  codec_aug:
+    enabled: true
+    p: 0.8
+    resolutions:
+    - 8
+    - 16
+    - 32
+    - 64
+    - 112
+    - 224
+    qualities:
+    - 1
+    - 10
+    - 25
+    - 50
+    - 75
+    - 95
+model:
+  type: classifier
+  backbone: mobilenet_v3_small
+  pretrained: true
+  hidden_dim: 256
+channel:
+  type: identity
+  csi_dim: 4
+loss:
+  lambda_rate: 0.0
+  lambda_sparse: 0.0
+  lambda_rob: 0.0
+optimizer:
+  name: adamw
+  lr: 0.0001
+  weight_decay: 0.0001
+  grad_clip_norm: 5.0
+eval:
+  snr_points:
+  - -5
+  - 0
+  - 5
+  - 10
+  - 15
+  - 20
